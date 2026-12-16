@@ -644,7 +644,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -1271,7 +1271,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -6179,7 +6179,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -11277,7 +11277,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -26744,7 +26744,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -33095,7 +33095,7 @@
    "vlastnosti": [],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -33982,8 +33982,8 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-16",
+   "aktivni": true,
    "_detail": true,
    "historie": [
     {
@@ -36649,8 +36649,8 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-13",
-   "aktivni": false,
+   "posledni": "2026-12-16",
+   "aktivni": true,
    "_detail": true,
    "historie": [
     {
@@ -40177,7 +40177,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -45374,7 +45374,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -45796,8 +45796,8 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-13",
-   "aktivni": false,
+   "posledni": "2026-12-16",
+   "aktivni": true,
    "_detail": true,
    "historie": [
     {
@@ -53997,7 +53997,7 @@
    "zdroj": "iDNES Reality",
    "url": "https://reality.idnes.cz/detail/prodej/dum/brno-ujezdy/6ad092c8df7a2460e700915c/",
    "nazev": "Prodej domu 133 m² s pozemkem 206 m²",
-   "cena": 8990000,
+   "cena": 8750000,
    "obec": "Brno - Obřany",
    "adresa": "Újezdy, Brno - Obřany",
    "lat": 49.229390390807,
@@ -54039,6 +54039,10 @@
     {
      "d": "2026-11-25",
      "cena": 8990000
+    },
+    {
+     "d": "2026-12-16",
+     "cena": 8750000
     }
    ],
    "priroda": {
@@ -54099,8 +54103,8 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-13",
-   "aktivni": false,
+   "posledni": "2026-12-16",
+   "aktivni": true,
    "_detail": true,
    "historie": [
     {
@@ -54801,8 +54805,8 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-16",
+   "aktivni": true,
    "_detail": true,
    "historie": [
     {
@@ -55137,7 +55141,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -56865,8 +56869,8 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-16",
+   "aktivni": true,
    "_detail": true,
    "historie": [
     {
@@ -68442,7 +68446,7 @@
    },
    "prvni": "2026-10-17",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -70291,7 +70295,7 @@
    },
    "prvni": "2026-10-19",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -70865,7 +70869,7 @@
    },
    "prvni": "2026-10-20",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -72111,7 +72115,7 @@
    },
    "prvni": "2026-10-21",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -72250,7 +72254,7 @@
    },
    "prvni": "2026-10-21",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -72993,7 +72997,7 @@
    },
    "prvni": "2026-10-21",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -73352,7 +73356,7 @@
    },
    "prvni": "2026-10-21",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -74665,8 +74669,8 @@
     "vlak": 7085
    },
    "prvni": "2026-10-22",
-   "posledni": "2026-12-11",
-   "aktivni": false,
+   "posledni": "2026-12-16",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -82611,7 +82615,7 @@
    },
    "prvni": "2026-10-31",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -84490,7 +84494,7 @@
    },
    "prvni": "2026-11-03",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -86184,7 +86188,7 @@
    },
    "prvni": "2026-11-04",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -87325,7 +87329,7 @@
    },
    "prvni": "2026-11-05",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -87812,7 +87816,7 @@
    },
    "prvni": "2026-11-06",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -89287,7 +89291,7 @@
    },
    "prvni": "2026-11-09",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -89665,7 +89669,7 @@
    },
    "prvni": "2026-11-09",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -91126,7 +91130,7 @@
    },
    "prvni": "2026-11-11",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -91884,8 +91888,8 @@
     "vlak": 3539
    },
    "prvni": "2026-11-12",
-   "posledni": "2026-12-13",
-   "aktivni": false,
+   "posledni": "2026-12-16",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -93883,7 +93887,7 @@
    },
    "prvni": "2026-11-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -94156,7 +94160,7 @@
    },
    "prvni": "2026-11-16",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -94238,7 +94242,7 @@
    },
    "prvni": "2026-11-16",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -95556,8 +95560,8 @@
     "vlak": 6468
    },
    "prvni": "2026-11-18",
-   "posledni": "2026-12-11",
-   "aktivni": false,
+   "posledni": "2026-12-16",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -95929,7 +95933,7 @@
    },
    "prvni": "2026-11-18",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -96676,7 +96680,7 @@
    },
    "prvni": "2026-11-19",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -98546,7 +98550,7 @@
    },
    "prvni": "2026-11-21",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -98898,7 +98902,7 @@
    },
    "prvni": "2026-11-23",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -106830,7 +106834,7 @@
    },
    "prvni": "2026-12-07",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -107518,7 +107522,7 @@
    },
    "prvni": "2026-12-08",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -107586,7 +107590,7 @@
    },
    "prvni": "2026-12-08",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -109390,8 +109394,8 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-12-11",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-16",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -110186,7 +110190,7 @@
    "poi": {},
    "prvni": "2026-12-14",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -110512,29 +110516,171 @@
    },
    "poi_odhad": true,
    "dum": "sr-511332428"
+  },
+  "id-6b2266976c19b431b6054116": {
+   "id": "id-6b2266976c19b431b6054116",
+   "zdroj": "iDNES Reality",
+   "url": "https://reality.idnes.cz/detail/prodej/dum/omice/6b2266976c19b431b6054116/",
+   "nazev": "Prodej domu 119 m² s pozemkem 195 m²",
+   "cena": 7490000,
+   "obec": "Omice",
+   "adresa": "Omice",
+   "lat": 49.1700661111,
+   "lon": 16.4517583333,
+   "presnost": "adresa",
+   "pokoje": 3,
+   "dispozice": "3+1",
+   "uzitna": 119,
+   "pozemek": 195,
+   "typ": "",
+   "poloha": "",
+   "stavba": "cihla",
+   "stav": "",
+   "penb": "G",
+   "rk": "Bidli",
+   "popis": "Rodinný dům 3+1 v Omicích se zahradou a potenciálem podkroví Hledáte rodinný dům v klidné lokalitě, obklopené přírodou, a přitom s Brnem na dosah? V Omicích nabízíme k prodeji rodinný dům o dispozici 3+1 s menším dvorem, prostorným sklepním zázemím a půdou, která nabízí zajímavý potenciál pro…",
+   "fotky": [
+    "https://sta-reality2.1gr.cz/sta/compile/thumbs/7/2/5/d8d875e982a530200eb876249a283.webp",
+    "https://sta-reality2.1gr.cz/sta/compile/thumbs/3/6/3/ef8cfe35dd2c91e504116f2f5e512.jpg",
+    "https://sta-reality2.1gr.cz/sta/compile/thumbs/3/e/8/5cc32bd6be4ed130077d61b6d4037.jpg"
+   ],
+   "vlastnosti": [
+    "sklep",
+    "klidná lokalita"
+   ],
+   "voda": "vodovod",
+   "kanalizace": "veřejná kanalizace",
+   "garaz": null,
+   "sklep": true,
+   "poi": {
+    "skolka": 186,
+    "skola": 2858,
+    "obchod": 50,
+    "lekar": 3924,
+    "bus": 22,
+    "vlak": 1068
+   },
+   "prvni": "2026-12-16",
+   "posledni": "2026-12-16",
+   "aktivni": true,
+   "_detail": true,
+   "_dv": 2,
+   "historie": [
+    {
+     "d": "2026-12-16",
+     "cena": 7490000
+    }
+   ],
+   "priroda": {
+    "les_m": 152,
+    "les_1km": 54,
+    "les_2km": 76,
+    "vyska": 393,
+    "prevyseni": 171,
+    "clenitost": 43
+   },
+   "_geo": "49.1701,16.4518",
+   "vzdusne": {
+    "rosice": 4.8,
+    "strelice": 4.0,
+    "padochov": 8.4
+   },
+   "poi_odhad": true,
+   "dum": "sr-3423825996"
+  },
+  "id-6b22537e657a32b9c90f3649": {
+   "id": "id-6b22537e657a32b9c90f3649",
+   "zdroj": "iDNES Reality",
+   "url": "https://reality.idnes.cz/detail/prodej/dum/brno-kovarovicova/6b22537e657a32b9c90f3649/",
+   "nazev": "Prodej domu 148 m² s pozemkem 151 m²",
+   "cena": 12900000,
+   "obec": "Brno - Žabovřesky",
+   "adresa": "Kovařovicova, Brno - Žabovřesky",
+   "lat": 49.2133159,
+   "lon": 16.5727099,
+   "presnost": "adresa",
+   "pokoje": 5,
+   "dispozice": "5+kk",
+   "uzitna": 148,
+   "pozemek": 151,
+   "typ": "",
+   "poloha": "řadový",
+   "stavba": "cihla",
+   "stav": "před rekonstrukcí",
+   "penb": "G",
+   "rk": "BRAVIS REALITY s.r.o.",
+   "popis": "Prodej rodinného domu 3+1, ul. Kovařovicova, Brno - Žabovřesky, žádaná lokalita, k rekonstrukci - mo Ve výhradním zastoupení majitele Vám nabízíme ke koupi rodinný dům na ulici Kovařovicova, v jedné z nejvyhledávanějších lokalit Brna – městské části Žabovřesky. Jedná se o cihlový řadový dům o…",
+   "fotky": [
+    "https://sta-reality2.1gr.cz/sta/compile/thumbs/8/1/f/7d1e541e9e116972142c451ae044e.webp",
+    "https://sta-reality2.1gr.cz/sta/compile/thumbs/d/d/b/1b802b6033c744f125ce3b97b3b6c.jpg",
+    "https://sta-reality2.1gr.cz/sta/compile/thumbs/b/6/2/a81d65d5290adc3bd41a05e7eb044.jpg"
+   ],
+   "vlastnosti": [
+    "sklep",
+    "k rekonstrukci"
+   ],
+   "voda": "vodovod",
+   "kanalizace": "veřejná kanalizace",
+   "garaz": null,
+   "sklep": true,
+   "poi": {
+    "skolka": 305,
+    "skola": 478,
+    "obchod": 403,
+    "lekar": 288,
+    "bus": 360,
+    "vlak": 2749
+   },
+   "prvni": "2026-12-16",
+   "posledni": "2026-12-16",
+   "aktivni": true,
+   "_detail": true,
+   "_dv": 2,
+   "historie": [
+    {
+     "d": "2026-12-16",
+     "cena": 12900000
+    }
+   ],
+   "priroda": {
+    "les_m": 519,
+    "les_1km": 42,
+    "les_2km": 46,
+    "vyska": 213,
+    "prevyseni": 137,
+    "clenitost": 33
+   },
+   "_geo": "49.2133,16.5727",
+   "vzdusne": {
+    "rosice": 13.9,
+    "strelice": 8.6,
+    "padochov": 18.4
+   },
+   "poi_odhad": true,
+   "dum": "sr-2975899724"
   }
  },
  "zdroje": {
   "Sreality": {
    "ok": true,
-   "pocet": 419,
-   "cas": "2026-12-16T00:31:37+00:00"
+   "pocet": 409,
+   "cas": "2026-12-16T15:28:48+00:00"
   },
   "iDNES Reality": {
    "ok": true,
-   "pocet": 406,
-   "cas": "2026-12-16T00:32:09+00:00"
+   "pocet": 400,
+   "cas": "2026-12-16T15:29:18+00:00"
   },
   "Bezrealitky": {
    "ok": true,
    "pocet": 6,
-   "cas": "2026-12-16T00:32:24+00:00"
+   "cas": "2026-12-16T15:29:33+00:00"
   },
   "Reas": {
    "ok": true,
-   "pocet": 55,
-   "cas": "2026-12-16T00:32:40+00:00"
+   "pocet": 54,
+   "cas": "2026-12-16T15:29:47+00:00"
   }
  },
- "aktualizovano": "2026-12-16T00:32:40+00:00"
+ "aktualizovano": "2026-12-16T15:29:47+00:00"
 }
