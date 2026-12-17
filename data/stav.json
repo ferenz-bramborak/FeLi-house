@@ -96,7 +96,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -230,7 +230,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -508,7 +508,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -577,7 +577,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -643,8 +643,8 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "historie": [
     {
@@ -773,7 +773,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -846,7 +846,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -912,7 +912,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -1050,7 +1050,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -1125,7 +1125,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -1205,7 +1205,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -1527,7 +1527,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -1596,7 +1596,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -1660,7 +1660,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -1739,7 +1739,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -1948,7 +1948,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -1986,7 +1986,7 @@
    "zdroj": "Sreality",
    "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/brno/197136460",
    "nazev": "Prodej rodinného domu 133 m², pozemek 206 m²",
-   "cena": 8990000,
+   "cena": 8750000,
    "obec": "Brno",
    "adresa": "Újezdy, Obřany",
    "lat": 49.229395589682305,
@@ -2013,7 +2013,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -2028,6 +2028,10 @@
     {
      "d": "2026-11-25",
      "cena": 8990000
+    },
+    {
+     "d": "2026-12-17",
+     "cena": 8750000
     }
    ],
    "priroda": {
@@ -2087,7 +2091,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -2472,7 +2476,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -2553,7 +2557,7 @@
     "u lesa"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -2634,7 +2638,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -3263,7 +3267,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -3576,7 +3580,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -3644,7 +3648,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -3868,7 +3872,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -4062,7 +4066,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -4136,7 +4140,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -4200,7 +4204,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -4274,7 +4278,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -4360,7 +4364,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -4435,7 +4439,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -4502,7 +4506,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -4568,7 +4572,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -4631,7 +4635,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -4862,7 +4866,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -5257,7 +5261,7 @@
    "zdroj": "Sreality",
    "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/brno/948797516",
    "nazev": "Prodej rodinného domu 70 m², pozemek 305 m²",
-   "cena": 8750000,
+   "cena": 8500000,
    "obec": "Brno",
    "adresa": "Klimešova, Ořešín",
    "lat": 49.27627359715515,
@@ -5286,13 +5290,17 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
     {
      "d": "2026-10-15",
      "cena": 8750000
+    },
+    {
+     "d": "2026-12-17",
+     "cena": 8500000
     }
    ],
    "priroda": {
@@ -5353,7 +5361,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -5421,7 +5429,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -5488,7 +5496,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -5552,7 +5560,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -5622,7 +5630,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -5694,7 +5702,7 @@
     "u lesa"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -5901,7 +5909,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -6027,7 +6035,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -6056,14 +6064,7 @@
    },
    "dum": "sr-1903235148",
    "garaz": true,
-   "poi": {
-    "skolka": 338,
-    "skola": 338,
-    "obchod": 436,
-    "lekar": 2602,
-    "bus": 387,
-    "vlak": 1953
-   },
+   "poi": {},
    "_dv": 2,
    "voda": "",
    "kanalizace": "",
@@ -6253,7 +6254,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -6322,7 +6323,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -6516,7 +6517,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -6578,7 +6579,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -6642,7 +6643,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -6707,7 +6708,7 @@
     "tepelné čerpadlo"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -6780,7 +6781,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -6850,7 +6851,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -7012,7 +7013,7 @@
     "tepelné čerpadlo"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -7082,7 +7083,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -7290,7 +7291,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -7597,7 +7598,7 @@
     "tepelné čerpadlo"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -7665,7 +7666,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -7720,7 +7721,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -7787,7 +7788,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -7867,7 +7868,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -7933,7 +7934,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -8144,7 +8145,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -8228,7 +8229,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -8306,7 +8307,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -8519,7 +8520,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -8543,14 +8544,7 @@
     "padochov": 19.1
    },
    "dum": "sr-3424391244",
-   "poi": {
-    "skolka": 857,
-    "skola": 857,
-    "obchod": 2022,
-    "lekar": 2254,
-    "bus": 177,
-    "vlak": 2941
-   },
+   "poi": {},
    "poi_odhad": true
   },
   "sr-3178572": {
@@ -8695,7 +8689,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -8762,7 +8756,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -8907,7 +8901,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -9184,7 +9178,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -9316,7 +9310,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -9379,7 +9373,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -9443,7 +9437,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -9507,7 +9501,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -9586,7 +9580,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -9733,7 +9727,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -9801,7 +9795,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -9942,7 +9936,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -10010,7 +10004,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -10152,7 +10146,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -10622,7 +10616,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -10689,7 +10683,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -10920,7 +10914,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -11058,7 +11052,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -11208,7 +11202,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -11362,7 +11356,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -11514,7 +11508,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -11659,7 +11653,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -11727,7 +11721,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -11808,7 +11802,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -11875,7 +11869,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -11932,7 +11926,7 @@
    "zdroj": "Sreality",
    "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/brno/3586986060",
    "nazev": "Prodej rodinného domu 96 m², pozemek 113 m²",
-   "cena": 13888888,
+   "cena": 11999888,
    "obec": "Brno",
    "adresa": "Kozinova, Slatina",
    "lat": 49.184008,
@@ -11961,13 +11955,17 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
     {
      "d": "2026-10-15",
      "cena": 13888888
+    },
+    {
+     "d": "2026-12-17",
+     "cena": 11999888
     }
    ],
    "priroda": {
@@ -12094,7 +12092,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -12158,7 +12156,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -12348,7 +12346,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -12483,7 +12481,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -12757,7 +12755,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -12889,7 +12887,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -12963,7 +12961,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -13247,7 +13245,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -13391,7 +13389,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -13455,7 +13453,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -13519,7 +13517,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -13548,13 +13546,14 @@
    },
    "dum": "sr-1309769804",
    "poi": {
-    "skolka": 489,
-    "skola": 491,
-    "obchod": 1120,
-    "lekar": 287,
-    "bus": 384,
-    "vlak": 490
-   }
+    "skolka": 555,
+    "skola": 402,
+    "obchod": 787,
+    "lekar": 86,
+    "bus": 179,
+    "vlak": 258
+   },
+   "poi_odhad": true
   },
   "sr-1016991820": {
    "id": "sr-1016991820",
@@ -13587,7 +13586,7 @@
     "bazén"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -13737,7 +13736,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -13808,7 +13807,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -14030,7 +14029,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -14111,7 +14110,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -14191,7 +14190,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -14257,7 +14256,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -14323,7 +14322,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -14533,7 +14532,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -14606,7 +14605,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -14666,7 +14665,7 @@
     "tepelné čerpadlo"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -14799,7 +14798,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -14860,7 +14859,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -14932,7 +14931,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -15270,7 +15269,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -15337,7 +15336,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -15472,7 +15471,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -15542,7 +15541,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -15608,7 +15607,7 @@
     "fotovoltaika"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -15678,7 +15677,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -15989,7 +15988,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -16053,7 +16052,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -16123,7 +16122,7 @@
     "bazén"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -16313,7 +16312,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -16379,7 +16378,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -16723,7 +16722,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -16789,7 +16788,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -16855,7 +16854,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -17217,7 +17216,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -17514,7 +17513,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -17726,7 +17725,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -17881,7 +17880,7 @@
     "bazén"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -18013,7 +18012,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -18146,7 +18145,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -18225,7 +18224,7 @@
     "u lesa"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -18295,7 +18294,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -18445,7 +18444,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -18510,7 +18509,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -18577,7 +18576,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -18643,7 +18642,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -18707,7 +18706,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -18839,7 +18838,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -18903,7 +18902,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -18974,7 +18973,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -19039,7 +19038,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -19163,7 +19162,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -19360,7 +19359,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -19421,7 +19420,7 @@
     "fotovoltaika"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -19495,7 +19494,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -19700,7 +19699,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -19848,7 +19847,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -19977,7 +19976,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -20042,7 +20041,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -20173,7 +20172,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -20247,7 +20246,7 @@
     "bazén"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -20393,7 +20392,7 @@
     "bazén"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -20543,7 +20542,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -20762,7 +20761,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -21041,7 +21040,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -21099,7 +21098,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -21357,7 +21356,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -21560,7 +21559,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -21853,7 +21852,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -21920,7 +21919,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -22005,7 +22004,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -22078,7 +22077,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -22148,7 +22147,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -22427,7 +22426,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -22496,7 +22495,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -22623,7 +22622,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -22968,7 +22967,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -23113,7 +23112,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -23266,7 +23265,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -23337,7 +23336,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -23684,7 +23683,7 @@
     "tepelné čerpadlo"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -24009,7 +24008,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -24152,7 +24151,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -24280,7 +24279,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -24305,13 +24304,14 @@
    },
    "dum": "sr-811778124",
    "poi": {
-    "skolka": 161,
-    "skola": 161,
-    "obchod": 328,
-    "lekar": 420,
-    "bus": 249,
-    "vlak": 3514
-   }
+    "skolka": 212,
+    "skola": 254,
+    "obchod": 290,
+    "lekar": 311,
+    "bus": 35,
+    "vlak": 3259
+   },
+   "poi_odhad": true
   },
   "sr-2025635916": {
    "id": "sr-2025635916",
@@ -24431,7 +24431,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -24644,7 +24644,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -24724,7 +24724,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -24789,7 +24789,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -24989,7 +24989,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -25133,7 +25133,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -25197,7 +25197,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -25263,7 +25263,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -25337,7 +25337,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -25396,7 +25396,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -25455,7 +25455,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -25514,7 +25514,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -25571,7 +25571,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -25650,7 +25650,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -25856,7 +25856,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -25921,7 +25921,7 @@
     "fotovoltaika"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -25986,7 +25986,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -26054,7 +26054,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -26122,7 +26122,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -26189,7 +26189,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -26255,7 +26255,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -26329,7 +26329,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -26605,7 +26605,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -26671,7 +26671,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -26822,7 +26822,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -26903,7 +26903,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -26969,7 +26969,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -27099,7 +27099,7 @@
     "fotovoltaika"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -27169,7 +27169,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -27307,7 +27307,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -27453,7 +27453,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -27569,7 +27569,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -27633,7 +27633,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -27797,7 +27797,7 @@
     "bazén"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -27861,7 +27861,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -27942,7 +27942,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -28008,7 +28008,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -28074,7 +28074,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -28219,7 +28219,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -28304,7 +28304,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -28370,7 +28370,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -28517,7 +28517,7 @@
     "fotovoltaika"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -28590,7 +28590,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -28723,7 +28723,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -28802,7 +28802,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -28961,7 +28961,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -29027,7 +29027,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -29159,7 +29159,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -29227,7 +29227,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -29370,7 +29370,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -29583,7 +29583,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -29739,7 +29739,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -29885,7 +29885,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -29952,7 +29952,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -30016,7 +30016,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -30145,7 +30145,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -30321,7 +30321,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -30382,7 +30382,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -30444,7 +30444,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -30575,7 +30575,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -30640,7 +30640,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -30835,7 +30835,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -30901,7 +30901,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -31049,8 +31049,8 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-13",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "historie": [
     {
@@ -31128,7 +31128,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -31271,7 +31271,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -31514,7 +31514,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -31579,7 +31579,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -31628,7 +31628,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -31713,7 +31713,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -31878,7 +31878,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -32141,7 +32141,7 @@
     "u lesa"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -32223,7 +32223,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -32522,7 +32522,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -32645,7 +32645,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -32787,8 +32787,8 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "historie": [
     {
@@ -32919,7 +32919,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -32980,7 +32980,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -33344,7 +33344,7 @@
     "tepelné čerpadlo"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -33431,7 +33431,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -33512,7 +33512,7 @@
     "fotovoltaika"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -33703,8 +33703,8 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "historie": [
     {
@@ -33982,7 +33982,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -34048,7 +34048,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -34107,7 +34107,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -34246,7 +34246,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -34312,7 +34312,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -34463,7 +34463,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -34624,7 +34624,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -34693,7 +34693,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -34839,7 +34839,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -34950,7 +34950,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -35040,7 +35040,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -35373,8 +35373,8 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "historie": [
     {
@@ -35453,7 +35453,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -35533,7 +35533,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -35617,7 +35617,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -35910,7 +35910,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -36046,7 +36046,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -36135,7 +36135,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -36320,7 +36320,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -36382,7 +36382,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -36518,7 +36518,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -36649,7 +36649,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -36854,7 +36854,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -36934,7 +36934,7 @@
     "bazén"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -36978,7 +36978,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -37044,7 +37044,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -37194,7 +37194,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -37266,7 +37266,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -37349,7 +37349,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -37429,7 +37429,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -37458,12 +37458,12 @@
    },
    "dum": "sr-1309769804",
    "poi": {
-    "skolka": 489,
-    "skola": 491,
-    "obchod": 1120,
-    "lekar": 287,
-    "bus": 384,
-    "vlak": 490
+    "skolka": 555,
+    "skola": 402,
+    "obchod": 787,
+    "lekar": 86,
+    "bus": 179,
+    "vlak": 258
    },
    "poi_odhad": true
   },
@@ -37666,7 +37666,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -37710,7 +37710,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -37776,7 +37776,7 @@
     "tepelné čerpadlo"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -38045,7 +38045,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -38238,7 +38238,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -38377,7 +38377,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -38856,7 +38856,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -39059,7 +39059,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -39495,7 +39495,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -39825,7 +39825,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -39983,7 +39983,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -40302,7 +40302,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -40350,7 +40350,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -40417,7 +40417,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -40633,7 +40633,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -40782,7 +40782,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -40853,7 +40853,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -40923,7 +40923,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -41158,7 +41158,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -41602,7 +41602,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -41905,7 +41905,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -41962,7 +41962,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -42008,7 +42008,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -42082,7 +42082,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -42285,7 +42285,7 @@
     "fotovoltaika"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -42820,7 +42820,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -42950,7 +42950,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -43008,7 +43008,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -43082,7 +43082,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -43153,7 +43153,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -43239,7 +43239,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -43384,7 +43384,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -43447,7 +43447,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -43718,7 +43718,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -43853,7 +43853,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -43931,7 +43931,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -44066,7 +44066,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -44446,7 +44446,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -44756,7 +44756,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -44901,7 +44901,7 @@
     "fotovoltaika"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -45289,7 +45289,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -45547,12 +45547,12 @@
    },
    "dum": "sr-811778124",
    "poi": {
-    "skolka": 161,
-    "skola": 161,
-    "obchod": 328,
-    "lekar": 420,
-    "bus": 249,
-    "vlak": 3514
+    "skolka": 212,
+    "skola": 254,
+    "obchod": 290,
+    "lekar": 311,
+    "bus": 35,
+    "vlak": 3259
    },
    "poi_odhad": true
   },
@@ -45589,7 +45589,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -45654,7 +45654,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -45796,7 +45796,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -46028,7 +46028,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -46113,7 +46113,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -46286,7 +46286,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -46407,7 +46407,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -46456,7 +46456,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -46546,7 +46546,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -46726,7 +46726,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -46801,7 +46801,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -46861,7 +46861,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -46921,7 +46921,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -46981,7 +46981,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -47161,7 +47161,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -47249,7 +47249,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -47327,7 +47327,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -47414,7 +47414,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -47472,7 +47472,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -47602,7 +47602,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -47837,7 +47837,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -48132,7 +48132,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -48365,7 +48365,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -48591,7 +48591,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -48819,7 +48819,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -48879,7 +48879,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -48946,7 +48946,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -49245,7 +49245,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -49310,7 +49310,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -49377,7 +49377,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -49444,7 +49444,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -49517,7 +49517,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -49652,7 +49652,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -49708,7 +49708,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -49923,7 +49923,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -50139,7 +50139,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -50208,7 +50208,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -50426,7 +50426,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -50559,7 +50559,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -50622,7 +50622,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -50755,7 +50755,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -50833,7 +50833,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -50983,7 +50983,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -51132,7 +51132,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -51286,7 +51286,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -51353,7 +51353,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -51418,7 +51418,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -51481,7 +51481,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -51596,7 +51596,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -51659,7 +51659,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [],
@@ -51720,7 +51720,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -51847,7 +51847,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -51931,7 +51931,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -52136,7 +52136,7 @@
     "tepelné čerpadlo"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -52199,7 +52199,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -52265,7 +52265,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -52474,7 +52474,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -52537,7 +52537,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -52602,7 +52602,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -52814,7 +52814,7 @@
     "fotovoltaika"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -52886,7 +52886,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -52957,7 +52957,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -53017,7 +53017,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -53079,7 +53079,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -53141,7 +53141,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -53201,7 +53201,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -53269,7 +53269,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -53429,7 +53429,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -53785,7 +53785,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -53836,7 +53836,7 @@
     "u lesa"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -53972,7 +53972,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -54024,7 +54024,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -54103,7 +54103,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -54169,7 +54169,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -54301,7 +54301,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -54360,7 +54360,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -54503,7 +54503,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -54568,7 +54568,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -54626,7 +54626,7 @@
     "u lesa"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -54669,7 +54669,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -54741,8 +54741,8 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-13",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "historie": [
     {
@@ -54805,7 +54805,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -54874,7 +54874,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -54905,7 +54905,7 @@
    "zdroj": "iDNES Reality",
    "url": "https://reality.idnes.cz/detail/prodej/dum/brno-klimesova/6a1ee70fe8375317c905d0e2/",
    "nazev": "Prodej domu 70 m² s pozemkem 305 m²",
-   "cena": 8750000,
+   "cena": 8500000,
    "obec": "Brno - Ořešín",
    "adresa": "Klimešova, Brno - Ořešín",
    "lat": 49.275236602814,
@@ -54934,13 +54934,17 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
     {
      "d": "2026-10-15",
      "cena": 8750000
+    },
+    {
+     "d": "2026-12-17",
+     "cena": 8500000
     }
    ],
    "priroda": {
@@ -55002,7 +55006,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -55070,7 +55074,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -55140,8 +55144,8 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "historie": [
     {
@@ -55207,7 +55211,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -55349,7 +55353,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -55742,7 +55746,7 @@
     "bazén"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -55805,7 +55809,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -56078,7 +56082,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -56296,7 +56300,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -56363,7 +56367,7 @@
     "bazén"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -56553,7 +56557,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -56620,7 +56624,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -56686,7 +56690,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -56869,7 +56873,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -56935,7 +56939,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -57001,7 +57005,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -57351,7 +57355,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -57462,7 +57466,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -57529,7 +57533,7 @@
    ],
    "prvni": "2026-10-15",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "historie": [
     {
@@ -57977,7 +57981,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -58047,7 +58051,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -58156,7 +58160,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -58289,7 +58293,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -58415,7 +58419,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -58475,7 +58479,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -58516,7 +58520,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -58575,7 +58579,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -58864,7 +58868,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -58905,7 +58909,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -58968,7 +58972,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -59282,7 +59286,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -59341,7 +59345,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -60402,7 +60406,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -60484,7 +60488,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -60783,12 +60787,12 @@
    },
    "dum": "re-6ace48833e9161256d9b70ac",
    "poi": {
-    "skolka": 355,
-    "skola": 337,
-    "obchod": 179,
-    "lekar": 178,
-    "bus": 202,
-    "vlak": 750
+    "skolka": 381,
+    "skola": 127,
+    "obchod": 222,
+    "lekar": 114,
+    "bus": 399,
+    "vlak": 433
    },
    "poi_odhad": true
   },
@@ -60895,7 +60899,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -60964,7 +60968,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -61107,7 +61111,7 @@
     "tepelné čerpadlo"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -61193,7 +61197,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -61561,7 +61565,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -61710,7 +61714,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -61776,7 +61780,7 @@
     "fotovoltaika"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -61843,7 +61847,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -61981,7 +61985,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -62006,12 +62010,12 @@
    },
    "dum": "sr-811778124",
    "poi": {
-    "skolka": 161,
-    "skola": 161,
-    "obchod": 328,
-    "lekar": 420,
-    "bus": 249,
-    "vlak": 3514
+    "skolka": 212,
+    "skola": 254,
+    "obchod": 290,
+    "lekar": 311,
+    "bus": 35,
+    "vlak": 3259
    },
    "poi_odhad": true
   },
@@ -62048,7 +62052,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -62118,7 +62122,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -62184,7 +62188,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -62265,7 +62269,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -62332,7 +62336,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -62626,7 +62630,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -62700,7 +62704,7 @@
     "fotovoltaika"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -62787,7 +62791,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -62847,7 +62851,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -62995,7 +62999,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -63076,7 +63080,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -63141,7 +63145,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -63226,7 +63230,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -63297,7 +63301,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -63660,7 +63664,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -63728,7 +63732,7 @@
     "krb"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -63812,7 +63816,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -63892,7 +63896,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -63965,7 +63969,7 @@
     "studna"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -64111,7 +64115,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -64199,7 +64203,7 @@
     "garáž"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [],
@@ -64259,7 +64263,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -64332,7 +64336,7 @@
     "sklep"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -64616,7 +64620,7 @@
     "výhled"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [],
@@ -64676,7 +64680,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -64974,7 +64978,7 @@
     "k rekonstrukci"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -65063,7 +65067,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -65126,7 +65130,7 @@
    ],
    "vlastnosti": [],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -65267,7 +65271,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -65400,7 +65404,7 @@
     "klidná lokalita"
    ],
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "historie": [
@@ -65470,7 +65474,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-10-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -65784,7 +65788,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-10-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -65926,7 +65930,7 @@
     "vlak": 6653
    },
    "prvni": "2026-10-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -66013,7 +66017,7 @@
     "vlak": 518
    },
    "prvni": "2026-10-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -66100,7 +66104,7 @@
     "vlak": 3888
    },
    "prvni": "2026-10-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -66168,7 +66172,7 @@
     "vlak": 2954
    },
    "prvni": "2026-10-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -66363,7 +66367,7 @@
     "vlak": 3368
    },
    "prvni": "2026-10-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -66948,7 +66952,7 @@
     "vlak": 6483
    },
    "prvni": "2026-10-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -67103,7 +67107,7 @@
     "vlak": 1978
    },
    "prvni": "2026-10-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -67254,7 +67258,7 @@
     "vlak": 1887
    },
    "prvni": "2026-10-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -67323,7 +67327,7 @@
     "vlak": 6427
    },
    "prvni": "2026-10-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -67611,7 +67615,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-10-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -67690,7 +67694,7 @@
     "vlak": 2776
    },
    "prvni": "2026-10-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -67761,7 +67765,7 @@
     "vlak": 901
    },
    "prvni": "2026-10-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -67831,7 +67835,7 @@
     "vlak": 1978
    },
    "prvni": "2026-10-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -68061,7 +68065,7 @@
     "vlak": 907
    },
    "prvni": "2026-10-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -68215,7 +68219,7 @@
     "vlak": 3994
    },
    "prvni": "2026-10-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -68516,8 +68520,8 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-10-17",
-   "posledni": "2026-12-08",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -68656,7 +68660,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-10-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -68921,7 +68925,7 @@
    "poi": {},
    "prvni": "2026-10-17",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -69274,7 +69278,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-10-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -69379,7 +69383,7 @@
    "zdroj": "iDNES Reality",
    "url": "https://reality.idnes.cz/detail/prodej/dum/brno-kozinova/6ac91ea96afabba02f066cac/",
    "nazev": "Prodej domu 96 m² s pozemkem 113 m²",
-   "cena": 13888888,
+   "cena": 11999888,
    "obec": "Brno - Slatina",
    "adresa": "Kozinova, Brno - Slatina",
    "lat": 49.184008,
@@ -69420,7 +69424,7 @@
     "vlak": 1573
    },
    "prvni": "2026-10-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -69428,6 +69432,10 @@
     {
      "d": "2026-10-17",
      "cena": 13888888
+    },
+    {
+     "d": "2026-12-17",
+     "cena": 11999888
     }
    ],
    "priroda": {
@@ -69490,7 +69498,7 @@
     "vlak": 2224
    },
    "prvni": "2026-10-18",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -69559,7 +69567,7 @@
     "vlak": 2224
    },
    "prvni": "2026-10-18",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -69717,7 +69725,7 @@
     "vlak": 3474
    },
    "prvni": "2026-10-19",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -69798,7 +69806,7 @@
     "vlak": 3082
    },
    "prvni": "2026-10-19",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -69940,7 +69948,7 @@
     "vlak": 3474
    },
    "prvni": "2026-10-19",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -70084,7 +70092,7 @@
     "vlak": 2117
    },
    "prvni": "2026-10-19",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -70158,7 +70166,7 @@
     "vlak": 1738
    },
    "prvni": "2026-10-19",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -70432,7 +70440,7 @@
     "vlak": 3313
    },
    "prvni": "2026-10-19",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -70507,7 +70515,7 @@
     "vlak": 5256
    },
    "prvni": "2026-10-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -70651,7 +70659,7 @@
     "vlak": 564
    },
    "prvni": "2026-10-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -70722,7 +70730,7 @@
     "vlak": 1791
    },
    "prvni": "2026-10-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -70932,7 +70940,7 @@
     "vlak": 6767
    },
    "prvni": "2026-10-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -71528,7 +71536,7 @@
     "vlak": 3082
    },
    "prvni": "2026-10-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -71673,7 +71681,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-10-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -71818,7 +71826,7 @@
     "vlak": 5321
    },
    "prvni": "2026-10-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -71888,7 +71896,7 @@
     "vlak": 1976
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -71965,7 +71973,7 @@
     "vlak": 1885
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -72114,8 +72122,8 @@
     "vlak": 1426
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -72181,7 +72189,7 @@
     "vlak": 4333
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -72253,8 +72261,8 @@
     "vlak": 4333
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -72461,7 +72469,7 @@
     "vlak": 5264
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -72627,7 +72635,7 @@
     "vlak": 1364
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -72696,7 +72704,7 @@
     "vlak": 1632
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -72996,8 +73004,8 @@
     "vlak": 4333
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -73138,8 +73146,8 @@
     "vlak": 1791
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -73291,7 +73299,7 @@
     "vlak": 804
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -73416,7 +73424,7 @@
     "vlak": 1632
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -73486,7 +73494,7 @@
     "vlak": 1976
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -73555,7 +73563,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -73614,7 +73622,7 @@
     "vlak": 1426
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -73730,7 +73738,7 @@
     "vlak": 5264
    },
    "prvni": "2026-10-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -74317,7 +74325,7 @@
     "vlak": 2244
    },
    "prvni": "2026-10-22",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -74387,7 +74395,7 @@
     "vlak": 1343
    },
    "prvni": "2026-10-22",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -74598,7 +74606,7 @@
     "vlak": 3327
    },
    "prvni": "2026-10-22",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -74669,7 +74677,7 @@
     "vlak": 7085
    },
    "prvni": "2026-10-22",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -74818,7 +74826,7 @@
     "vlak": 3327
    },
    "prvni": "2026-10-22",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -75027,7 +75035,7 @@
     "vlak": 6427
    },
    "prvni": "2026-10-22",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -75225,7 +75233,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-10-22",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -75450,7 +75458,7 @@
     "vlak": 1343
    },
    "prvni": "2026-10-22",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -75523,7 +75531,7 @@
     "vlak": 1320
    },
    "prvni": "2026-10-22",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -75670,7 +75678,7 @@
     "vlak": 1343
    },
    "prvni": "2026-10-22",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -75822,7 +75830,7 @@
     "vlak": 740
    },
    "prvni": "2026-10-23",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -75959,7 +75967,7 @@
     "vlak": 514
    },
    "prvni": "2026-10-23",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -76453,7 +76461,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-10-23",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -76502,7 +76510,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-10-23",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -76935,7 +76943,7 @@
     "vlak": 713
    },
    "prvni": "2026-10-23",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -77009,7 +77017,7 @@
     "vlak": 1978
    },
    "prvni": "2026-10-23",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -77306,7 +77314,7 @@
     "vlak": 796
    },
    "prvni": "2026-10-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -77376,7 +77384,7 @@
     "vlak": 1079
    },
    "prvni": "2026-10-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -77455,7 +77463,7 @@
     "vlak": 1079
    },
    "prvni": "2026-10-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -77532,7 +77540,7 @@
     "vlak": 3272
    },
    "prvni": "2026-10-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -77603,7 +77611,7 @@
     "vlak": 796
    },
    "prvni": "2026-10-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -77677,7 +77685,7 @@
     "vlak": 5598
    },
    "prvni": "2026-10-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -77759,7 +77767,7 @@
     "vlak": 3272
    },
    "prvni": "2026-10-25",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -77828,7 +77836,7 @@
     "vlak": 3736
    },
    "prvni": "2026-10-25",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -77967,7 +77975,7 @@
     "vlak": 1454
    },
    "prvni": "2026-10-26",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -78123,7 +78131,7 @@
     "vlak": 3075
    },
    "prvni": "2026-10-26",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -78199,7 +78207,7 @@
     "vlak": 880
    },
    "prvni": "2026-10-26",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -78479,7 +78487,7 @@
     "vlak": 945
    },
    "prvni": "2026-10-26",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -78550,7 +78558,7 @@
     "vlak": 5961
    },
    "prvni": "2026-10-26",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -78623,7 +78631,7 @@
     "vlak": 5577
    },
    "prvni": "2026-10-26",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -78836,7 +78844,7 @@
     "vlak": 1454
    },
    "prvni": "2026-10-26",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -78908,7 +78916,7 @@
     "vlak": 3923
    },
    "prvni": "2026-10-26",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -78978,7 +78986,7 @@
     "vlak": 822
    },
    "prvni": "2026-10-27",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -79120,7 +79128,7 @@
     "vlak": 4228
    },
    "prvni": "2026-10-27",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -79188,7 +79196,7 @@
     "vlak": 3993
    },
    "prvni": "2026-10-27",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -79407,7 +79415,7 @@
     "vlak": 3058
    },
    "prvni": "2026-10-27",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -79491,7 +79499,7 @@
     "vlak": 258
    },
    "prvni": "2026-10-27",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -79560,7 +79568,7 @@
     "vlak": 822
    },
    "prvni": "2026-10-27",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -79703,7 +79711,7 @@
     "vlak": 880
    },
    "prvni": "2026-10-27",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -80073,7 +80081,7 @@
     "vlak": 276
    },
    "prvni": "2026-10-27",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -80143,7 +80151,7 @@
     "vlak": 286
    },
    "prvni": "2026-10-28",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -80211,7 +80219,7 @@
     "vlak": 3088
    },
    "prvni": "2026-10-28",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -80283,7 +80291,7 @@
     "vlak": 4228
    },
    "prvni": "2026-10-28",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -80496,7 +80504,7 @@
     "vlak": 3058
    },
    "prvni": "2026-10-28",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -80576,7 +80584,7 @@
     "vlak": 1385
    },
    "prvni": "2026-10-28",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -80735,7 +80743,7 @@
     "vlak": 3594
    },
    "prvni": "2026-10-29",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -80811,7 +80819,7 @@
     "vlak": 3252
    },
    "prvni": "2026-10-29",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -80890,7 +80898,7 @@
     "vlak": 1385
    },
    "prvni": "2026-10-29",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -81046,7 +81054,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-10-29",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -81102,7 +81110,7 @@
     "vlak": 3594
    },
    "prvni": "2026-10-29",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -81180,7 +81188,7 @@
    },
    "prvni": "2026-10-29",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -81262,7 +81270,7 @@
    },
    "prvni": "2026-10-29",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -81488,7 +81496,7 @@
     "vlak": 514
    },
    "prvni": "2026-10-29",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -81570,7 +81578,7 @@
     "vlak": 190
    },
    "prvni": "2026-10-29",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -81698,7 +81706,7 @@
     "vlak": 1385
    },
    "prvni": "2026-10-29",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -81777,7 +81785,7 @@
     "vlak": 286
    },
    "prvni": "2026-10-30",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -81845,7 +81853,7 @@
     "vlak": 5961
    },
    "prvni": "2026-10-30",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -81915,7 +81923,7 @@
     "vlak": 3540
    },
    "prvni": "2026-10-30",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -82060,7 +82068,7 @@
     "vlak": 276
    },
    "prvni": "2026-10-30",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -82123,7 +82131,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-10-30",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -82252,7 +82260,7 @@
     "vlak": 286
    },
    "prvni": "2026-10-30",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -82320,7 +82328,7 @@
     "vlak": 5961
    },
    "prvni": "2026-10-30",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -82474,7 +82482,7 @@
     "vlak": 1903
    },
    "prvni": "2026-10-31",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -82686,7 +82694,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-10-31",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -82938,7 +82946,7 @@
     "vlak": 1903
    },
    "prvni": "2026-10-31",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -83077,7 +83085,7 @@
     "vlak": 3282
    },
    "prvni": "2026-11-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -83157,7 +83165,7 @@
     "vlak": 564
    },
    "prvni": "2026-11-02",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -83230,7 +83238,7 @@
     "vlak": 2446
    },
    "prvni": "2026-11-02",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -83290,7 +83298,7 @@
     "vlak": 5525
    },
    "prvni": "2026-11-02",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -83360,7 +83368,7 @@
     "vlak": 663
    },
    "prvni": "2026-11-02",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -83586,7 +83594,7 @@
     "vlak": 2446
    },
    "prvni": "2026-11-02",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -83728,7 +83736,7 @@
     "vlak": 663
    },
    "prvni": "2026-11-02",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -84152,7 +84160,7 @@
     "vlak": 5525
    },
    "prvni": "2026-11-02",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -84292,7 +84300,7 @@
     "vlak": 5321
    },
    "prvni": "2026-11-03",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -84429,7 +84437,7 @@
     "vlak": 6156
    },
    "prvni": "2026-11-03",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -84637,7 +84645,7 @@
     "vlak": 1885
    },
    "prvni": "2026-11-03",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -84787,7 +84795,7 @@
     "vlak": 1885
    },
    "prvni": "2026-11-03",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -84990,7 +84998,7 @@
     "vlak": 4848
    },
    "prvni": "2026-11-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -85144,7 +85152,7 @@
     "vlak": 6349
    },
    "prvni": "2026-11-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -85209,7 +85217,7 @@
     "vlak": 6349
    },
    "prvni": "2026-11-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -85274,7 +85282,7 @@
     "vlak": 1006
    },
    "prvni": "2026-11-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -85348,8 +85356,8 @@
     "vlak": 2139
    },
    "prvni": "2026-11-04",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -85418,7 +85426,7 @@
     "vlak": 3708
    },
    "prvni": "2026-11-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -85488,7 +85496,7 @@
     "vlak": 355
    },
    "prvni": "2026-11-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -85561,7 +85569,7 @@
     "vlak": 3533
    },
    "prvni": "2026-11-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -85781,7 +85789,7 @@
     "vlak": 4273
    },
    "prvni": "2026-11-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -85929,7 +85937,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-11-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -85979,7 +85987,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-11-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -86038,7 +86046,7 @@
    },
    "prvni": "2026-11-04",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -86113,7 +86121,7 @@
     "vlak": 1006
    },
    "prvni": "2026-11-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -86262,7 +86270,7 @@
     "vlak": 945
    },
    "prvni": "2026-11-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -86333,7 +86341,7 @@
     "vlak": 5321
    },
    "prvni": "2026-11-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -86407,7 +86415,7 @@
     "vlak": 1055
    },
    "prvni": "2026-11-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -86477,7 +86485,7 @@
     "vlak": 2677
    },
    "prvni": "2026-11-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -86550,7 +86558,7 @@
     "vlak": 1498
    },
    "prvni": "2026-11-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -86624,7 +86632,7 @@
     "vlak": 1360
    },
    "prvni": "2026-11-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -87147,7 +87155,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-11-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -87268,7 +87276,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-11-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -87328,8 +87336,8 @@
     "vlak": 1360
    },
    "prvni": "2026-11-05",
-   "posledni": "2026-12-16",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -87404,7 +87412,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-11-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -87481,7 +87489,7 @@
     "vlak": 6156
    },
    "prvni": "2026-11-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -87889,7 +87897,7 @@
     "vlak": 3107
    },
    "prvni": "2026-11-06",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -88033,7 +88041,7 @@
     "vlak": 3474
    },
    "prvni": "2026-11-06",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -88175,7 +88183,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-11-06",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -88238,7 +88246,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-11-06",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -88356,7 +88364,7 @@
     "vlak": 3652
    },
    "prvni": "2026-11-07",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -88427,7 +88435,7 @@
     "vlak": 2855
    },
    "prvni": "2026-11-07",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -88569,7 +88577,7 @@
     "vlak": 3708
    },
    "prvni": "2026-11-07",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -88789,7 +88797,7 @@
     "vlak": 3154
    },
    "prvni": "2026-11-08",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -88929,7 +88937,7 @@
     "vlak": 3154
    },
    "prvni": "2026-11-08",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -89003,7 +89011,7 @@
     "vlak": 258
    },
    "prvni": "2026-11-08",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -89220,7 +89228,7 @@
     "vlak": 3154
    },
    "prvni": "2026-11-08",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -89434,7 +89442,7 @@
     "vlak": 3652
    },
    "prvni": "2026-11-09",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -89516,7 +89524,7 @@
     "vlak": 2855
    },
    "prvni": "2026-11-09",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -89598,7 +89606,7 @@
     "vlak": 2274
    },
    "prvni": "2026-11-09",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -89744,7 +89752,7 @@
     "vlak": 5459
    },
    "prvni": "2026-11-10",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -89894,7 +89902,7 @@
     "vlak": 3707
    },
    "prvni": "2026-11-10",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -90102,7 +90110,7 @@
     "vlak": 138
    },
    "prvni": "2026-11-10",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -90241,7 +90249,7 @@
     "vlak": 1130
    },
    "prvni": "2026-11-10",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -90312,8 +90320,8 @@
     "vlak": 5459
    },
    "prvni": "2026-11-10",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -90385,7 +90393,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-11-10",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -90442,8 +90450,8 @@
     "vlak": 1976
    },
    "prvni": "2026-11-10",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -90512,7 +90520,7 @@
     "vlak": 3707
    },
    "prvni": "2026-11-10",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -90584,7 +90592,7 @@
     "vlak": 425
    },
    "prvni": "2026-11-11",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -90861,7 +90869,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-11-11",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -91060,7 +91068,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-11-11",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -91348,7 +91356,7 @@
     "vlak": 3539
    },
    "prvni": "2026-11-12",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -91421,7 +91429,7 @@
     "vlak": 740
    },
    "prvni": "2026-11-12",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -91492,7 +91500,7 @@
     "vlak": 3344
    },
    "prvni": "2026-11-12",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -91574,7 +91582,7 @@
     "vlak": 3314
    },
    "prvni": "2026-11-12",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -91734,7 +91742,7 @@
     "vlak": 4356
    },
    "prvni": "2026-11-12",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -91888,7 +91896,7 @@
     "vlak": 3539
    },
    "prvni": "2026-11-12",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -91959,7 +91967,7 @@
     "vlak": 3344
    },
    "prvni": "2026-11-12",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -92091,7 +92099,7 @@
     "vlak": 3314
    },
    "prvni": "2026-11-12",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -92175,7 +92183,7 @@
    },
    "prvni": "2026-11-12",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -92314,7 +92322,7 @@
     "vlak": 1465
    },
    "prvni": "2026-11-12",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -92382,7 +92390,7 @@
     "vlak": 1465
    },
    "prvni": "2026-11-12",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -92454,7 +92462,7 @@
     "vlak": 4997
    },
    "prvni": "2026-11-13",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -92529,7 +92537,7 @@
     "vlak": 4273
    },
    "prvni": "2026-11-13",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -92600,7 +92608,7 @@
     "vlak": 4273
    },
    "prvni": "2026-11-13",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -92670,7 +92678,7 @@
     "vlak": 1105
    },
    "prvni": "2026-11-13",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -92892,7 +92900,7 @@
     "vlak": 4997
    },
    "prvni": "2026-11-13",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -92979,7 +92987,7 @@
     "vlak": 6679
    },
    "prvni": "2026-11-14",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -93260,7 +93268,7 @@
     "vlak": 2629
    },
    "prvni": "2026-11-14",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -93397,7 +93405,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-11-14",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -93467,7 +93475,7 @@
     "vlak": 4273
    },
    "prvni": "2026-11-14",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -93538,7 +93546,7 @@
     "vlak": 4273
    },
    "prvni": "2026-11-14",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -93613,7 +93621,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-11-14",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -93816,7 +93824,7 @@
     "vlak": 2490
    },
    "prvni": "2026-11-14",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -93886,8 +93894,8 @@
     "vlak": 1976
    },
    "prvni": "2026-11-15",
-   "posledni": "2026-12-16",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -94031,8 +94039,8 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-11-15",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -94096,7 +94104,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-11-15",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -94159,8 +94167,8 @@
     "vlak": 354
    },
    "prvni": "2026-11-16",
-   "posledni": "2026-12-16",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -94312,7 +94320,7 @@
     "vlak": 190
    },
    "prvni": "2026-11-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -94382,7 +94390,7 @@
     "vlak": 6178
    },
    "prvni": "2026-11-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -94459,7 +94467,7 @@
     "vlak": 2099
    },
    "prvni": "2026-11-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -94532,7 +94540,7 @@
     "vlak": 1850
    },
    "prvni": "2026-11-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -94617,7 +94625,7 @@
     "vlak": 2244
    },
    "prvni": "2026-11-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -94689,7 +94697,7 @@
     "vlak": 477
    },
    "prvni": "2026-11-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -94770,7 +94778,7 @@
     "vlak": 1030
    },
    "prvni": "2026-11-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -94845,7 +94853,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-11-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -94903,7 +94911,7 @@
     "vlak": 1850
    },
    "prvni": "2026-11-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -94979,7 +94987,7 @@
     "vlak": 1869
    },
    "prvni": "2026-11-17",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -95041,16 +95049,9 @@
    "kanalizace": "veřejná kanalizace",
    "garaz": null,
    "sklep": true,
-   "poi": {
-    "skolka": 185,
-    "skola": 440,
-    "obchod": 662,
-    "lekar": 352,
-    "bus": 213,
-    "vlak": 2413
-   },
+   "poi": {},
    "prvni": "2026-11-18",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -95190,7 +95191,7 @@
     "vlak": 4297
    },
    "prvni": "2026-11-18",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -95257,7 +95258,7 @@
     "vlak": 740
    },
    "prvni": "2026-11-18",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -95328,7 +95329,7 @@
     "vlak": 2236
    },
    "prvni": "2026-11-18",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -95560,7 +95561,7 @@
     "vlak": 6468
    },
    "prvni": "2026-11-18",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -95631,7 +95632,7 @@
     "vlak": 4297
    },
    "prvni": "2026-11-18",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -95779,7 +95780,7 @@
     "vlak": 2236
    },
    "prvni": "2026-11-18",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -95860,7 +95861,7 @@
     "vlak": 2677
    },
    "prvni": "2026-11-18",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -96004,7 +96005,7 @@
     "vlak": 190
    },
    "prvni": "2026-11-18",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -96137,7 +96138,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-11-18",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -96193,7 +96194,7 @@
     "vlak": 2413
    },
    "prvni": "2026-11-18",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -96264,7 +96265,7 @@
     "vlak": 889
    },
    "prvni": "2026-11-19",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -96324,15 +96325,15 @@
    "garaz": null,
    "sklep": null,
    "poi": {
-    "skolka": 161,
-    "skola": 161,
-    "obchod": 328,
-    "lekar": 420,
-    "bus": 249,
-    "vlak": 3514
+    "skolka": 212,
+    "skola": 254,
+    "obchod": 290,
+    "lekar": 311,
+    "bus": 35,
+    "vlak": 3259
    },
    "prvni": "2026-11-19",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -96402,7 +96403,7 @@
     "vlak": 671
    },
    "prvni": "2026-11-19",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -96540,7 +96541,7 @@
     "bus": 130
    },
    "prvni": "2026-11-19",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -96608,7 +96609,7 @@
     "vlak": 4997
    },
    "prvni": "2026-11-19",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -96679,8 +96680,8 @@
     "vlak": 4997
    },
    "prvni": "2026-11-19",
-   "posledni": "2026-12-16",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -96749,7 +96750,7 @@
     "vlak": 564
    },
    "prvni": "2026-11-19",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -96830,7 +96831,7 @@
     "vlak": 889
    },
    "prvni": "2026-11-19",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -96898,7 +96899,7 @@
     "vlak": 3898
    },
    "prvni": "2026-11-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -96965,7 +96966,7 @@
     "vlak": 480
    },
    "prvni": "2026-11-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -97036,7 +97037,7 @@
     "vlak": 1242
    },
    "prvni": "2026-11-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -97243,7 +97244,7 @@
    },
    "prvni": "2026-11-20",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -97312,7 +97313,7 @@
     "vlak": 671
    },
    "prvni": "2026-11-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -97383,7 +97384,7 @@
     "vlak": 4997
    },
    "prvni": "2026-11-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -97454,7 +97455,7 @@
     "vlak": 4997
    },
    "prvni": "2026-11-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -97521,7 +97522,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-11-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -97574,7 +97575,7 @@
     "vlak": 3898
    },
    "prvni": "2026-11-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -97718,7 +97719,7 @@
     "vlak": 901
    },
    "prvni": "2026-11-20",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -97788,7 +97789,7 @@
     "vlak": 670
    },
    "prvni": "2026-11-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -97857,7 +97858,7 @@
     "vlak": 3652
    },
    "prvni": "2026-11-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -97927,7 +97928,7 @@
     "vlak": 1535
    },
    "prvni": "2026-11-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -97996,7 +97997,7 @@
     "vlak": 1535
    },
    "prvni": "2026-11-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -98135,7 +98136,7 @@
     "vlak": 663
    },
    "prvni": "2026-11-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -98204,7 +98205,7 @@
     "vlak": 2490
    },
    "prvni": "2026-11-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -98273,7 +98274,7 @@
     "vlak": 670
    },
    "prvni": "2026-11-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -98341,7 +98342,7 @@
     "vlak": 1020
    },
    "prvni": "2026-11-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -98411,7 +98412,7 @@
     "vlak": 1535
    },
    "prvni": "2026-11-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -98481,7 +98482,7 @@
     "vlak": 1535
    },
    "prvni": "2026-11-21",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -98761,7 +98762,7 @@
     "vlak": 708
    },
    "prvni": "2026-11-22",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -98830,7 +98831,7 @@
     "vlak": 708
    },
    "prvni": "2026-11-22",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -98970,7 +98971,7 @@
     "vlak": 3626
    },
    "prvni": "2026-11-23",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -99050,7 +99051,7 @@
     "vlak": 4082
    },
    "prvni": "2026-11-23",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -99121,8 +99122,8 @@
     "vlak": 4203
    },
    "prvni": "2026-11-23",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -99356,7 +99357,7 @@
     "vlak": 663
    },
    "prvni": "2026-11-23",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -99421,7 +99422,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-11-23",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -99634,7 +99635,7 @@
     "vlak": 3533
    },
    "prvni": "2026-11-23",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -99784,7 +99785,7 @@
     "vlak": 4538
    },
    "prvni": "2026-11-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -99855,7 +99856,7 @@
     "vlak": 6485
    },
    "prvni": "2026-11-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -99928,7 +99929,7 @@
     "vlak": 3626
    },
    "prvni": "2026-11-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -99997,7 +99998,7 @@
     "vlak": 3626
    },
    "prvni": "2026-11-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -100076,7 +100077,7 @@
     "vlak": 4082
    },
    "prvni": "2026-11-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -100147,7 +100148,7 @@
     "vlak": 4203
    },
    "prvni": "2026-11-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -100229,7 +100230,7 @@
     "vlak": 2076
    },
    "prvni": "2026-11-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -100369,7 +100370,7 @@
     "vlak": 4375
    },
    "prvni": "2026-11-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -100440,7 +100441,7 @@
     "vlak": 3708
    },
    "prvni": "2026-11-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -100510,7 +100511,7 @@
     "vlak": 4538
    },
    "prvni": "2026-11-24",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -100663,7 +100664,7 @@
     "vlak": 477
    },
    "prvni": "2026-11-25",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -100802,8 +100803,8 @@
     "vlak": 3272
    },
    "prvni": "2026-11-25",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -100873,7 +100874,7 @@
     "vlak": 6485
    },
    "prvni": "2026-11-25",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -100946,7 +100947,7 @@
     "vlak": 425
    },
    "prvni": "2026-11-25",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -101018,7 +101019,7 @@
     "vlak": 712
    },
    "prvni": "2026-11-26",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -101162,7 +101163,7 @@
     "vlak": 3474
    },
    "prvni": "2026-11-26",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -101243,7 +101244,7 @@
     "vlak": 712
    },
    "prvni": "2026-11-26",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -101310,7 +101311,7 @@
     "vlak": 164
    },
    "prvni": "2026-11-26",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -101452,7 +101453,7 @@
     "vlak": 3474
    },
    "prvni": "2026-11-27",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -101534,7 +101535,7 @@
     "vlak": 3533
    },
    "prvni": "2026-11-27",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -101615,7 +101616,7 @@
     "vlak": 3626
    },
    "prvni": "2026-11-27",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -101688,7 +101689,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-11-27",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -101757,7 +101758,7 @@
     "vlak": 6269
    },
    "prvni": "2026-11-28",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -101909,7 +101910,7 @@
     "vlak": 911
    },
    "prvni": "2026-11-28",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -101981,7 +101982,7 @@
     "vlak": 305
    },
    "prvni": "2026-11-28",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -102050,7 +102051,7 @@
     "vlak": 4005
    },
    "prvni": "2026-11-28",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -102120,7 +102121,7 @@
     "vlak": 3498
    },
    "prvni": "2026-11-28",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -102189,7 +102190,7 @@
     "vlak": 6684
    },
    "prvni": "2026-11-28",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -102423,7 +102424,7 @@
     "vlak": 911
    },
    "prvni": "2026-11-28",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -102489,7 +102490,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-11-28",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -102544,7 +102545,7 @@
     "vlak": 477
    },
    "prvni": "2026-11-29",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -102615,7 +102616,7 @@
     "vlak": 1335
    },
    "prvni": "2026-11-29",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -102695,7 +102696,7 @@
     "vlak": 1976
    },
    "prvni": "2026-11-29",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -102768,7 +102769,7 @@
     "vlak": 4281
    },
    "prvni": "2026-11-30",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -102910,7 +102911,7 @@
     "vlak": 4200
    },
    "prvni": "2026-11-30",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -102981,16 +102982,9 @@
    "kanalizace": "",
    "garaz": true,
    "sklep": null,
-   "poi": {
-    "skolka": 338,
-    "skola": 338,
-    "obchod": 436,
-    "lekar": 2602,
-    "bus": 387,
-    "vlak": 1953
-   },
+   "poi": {},
    "prvni": "2026-12-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -103077,7 +103071,7 @@
     "vlak": 1956
    },
    "prvni": "2026-12-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -103147,7 +103141,7 @@
     "vlak": 2348
    },
    "prvni": "2026-12-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -103228,7 +103222,7 @@
     "vlak": 1347
    },
    "prvni": "2026-12-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -103296,7 +103290,7 @@
     "vlak": 164
    },
    "prvni": "2026-12-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -103369,7 +103363,7 @@
     "vlak": 1855
    },
    "prvni": "2026-12-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -103448,7 +103442,7 @@
     "vlak": 966
    },
    "prvni": "2026-12-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -103514,7 +103508,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-12-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -103569,7 +103563,7 @@
     "vlak": 2348
    },
    "prvni": "2026-12-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -103644,7 +103638,7 @@
    "poi": {},
    "prvni": "2026-12-01",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -103714,7 +103708,7 @@
     "vlak": 4830
    },
    "prvni": "2026-12-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -103788,7 +103782,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-12-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -103912,7 +103906,7 @@
     "vlak": 4587
    },
    "prvni": "2026-12-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -104060,7 +104054,7 @@
     "vlak": 1347
    },
    "prvni": "2026-12-01",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -104203,7 +104197,7 @@
     "vlak": 1432
    },
    "prvni": "2026-12-03",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -104340,7 +104334,7 @@
     "vlak": 3975
    },
    "prvni": "2026-12-03",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -104421,7 +104415,7 @@
     "vlak": 4830
    },
    "prvni": "2026-12-03",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -104557,7 +104551,7 @@
     "vlak": 3082
    },
    "prvni": "2026-12-03",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -104629,7 +104623,7 @@
     "vlak": 1432
    },
    "prvni": "2026-12-03",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -104699,7 +104693,7 @@
     "vlak": 3282
    },
    "prvni": "2026-12-03",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -104762,7 +104756,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-12-03",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -104817,7 +104811,7 @@
     "vlak": 4995
    },
    "prvni": "2026-12-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -104887,7 +104881,7 @@
     "vlak": 1413
    },
    "prvni": "2026-12-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -104971,7 +104965,7 @@
     "vlak": 4997
    },
    "prvni": "2026-12-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -105037,7 +105031,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-12-04",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -105175,7 +105169,7 @@
     "vlak": 3975
    },
    "prvni": "2026-12-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -105258,7 +105252,7 @@
     "vlak": 2236
    },
    "prvni": "2026-12-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -105331,7 +105325,7 @@
     "vlak": 1487
    },
    "prvni": "2026-12-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -105413,7 +105407,7 @@
     "vlak": 1487
    },
    "prvni": "2026-12-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -105485,7 +105479,7 @@
     "vlak": 3975
    },
    "prvni": "2026-12-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -105546,7 +105540,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-12-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -105605,7 +105599,7 @@
     "vlak": 2236
    },
    "prvni": "2026-12-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -105678,7 +105672,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-12-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -105728,7 +105722,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-12-05",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -105785,7 +105779,7 @@
     "vlak": 3405
    },
    "prvni": "2026-12-06",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -105931,7 +105925,7 @@
     "vlak": 5573
    },
    "prvni": "2026-12-07",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -106079,7 +106073,7 @@
     "vlak": 4538
    },
    "prvni": "2026-12-07",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -106160,7 +106154,7 @@
     "vlak": 243
    },
    "prvni": "2026-12-07",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -106230,7 +106224,7 @@
     "vlak": 4333
    },
    "prvni": "2026-12-07",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -106371,7 +106365,7 @@
     "vlak": 1677
    },
    "prvni": "2026-12-07",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -106440,7 +106434,7 @@
     "vlak": 3757
    },
    "prvni": "2026-12-07",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -106509,7 +106503,7 @@
     "vlak": 802
    },
    "prvni": "2026-12-07",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -106709,7 +106703,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-12-07",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -106765,7 +106759,7 @@
     "vlak": 243
    },
    "prvni": "2026-12-07",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -106833,8 +106827,8 @@
     "vlak": 4333
    },
    "prvni": "2026-12-07",
-   "posledni": "2026-12-16",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -107122,7 +107116,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-12-07",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -107177,7 +107171,7 @@
     "vlak": 6945
    },
    "prvni": "2026-12-08",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -107244,7 +107238,7 @@
     "vlak": 5001
    },
    "prvni": "2026-12-08",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -107324,7 +107318,7 @@
     "vlak": 6549
    },
    "prvni": "2026-12-08",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -107393,7 +107387,7 @@
     "vlak": 6945
    },
    "prvni": "2026-12-08",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -107466,7 +107460,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-12-08",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -107521,8 +107515,8 @@
     "vlak": 4333
    },
    "prvni": "2026-12-08",
-   "posledni": "2026-12-16",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -107589,8 +107583,8 @@
     "vlak": 4997
    },
    "prvni": "2026-12-08",
-   "posledni": "2026-12-16",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -107670,7 +107664,7 @@
     "vlak": 6549
    },
    "prvni": "2026-12-08",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -107751,7 +107745,7 @@
     "vlak": 6549
    },
    "prvni": "2026-12-08",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -107831,7 +107825,7 @@
     "vlak": 243
    },
    "prvni": "2026-12-09",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -107901,7 +107895,7 @@
     "vlak": 716
    },
    "prvni": "2026-12-09",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -107974,7 +107968,7 @@
     "vlak": 504
    },
    "prvni": "2026-12-09",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -108044,7 +108038,7 @@
     "vlak": 1677
    },
    "prvni": "2026-12-09",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -108113,7 +108107,7 @@
     "vlak": 243
    },
    "prvni": "2026-12-09",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -108186,7 +108180,7 @@
     "vlak": 504
    },
    "prvni": "2026-12-09",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -108257,7 +108251,7 @@
     "vlak": 5264
    },
    "prvni": "2026-12-09",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -108480,7 +108474,7 @@
     "vlak": 6483
    },
    "prvni": "2026-12-10",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -108620,7 +108614,7 @@
     "vlak": 6483
    },
    "prvni": "2026-12-10",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -108683,7 +108677,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-12-10",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -108739,7 +108733,7 @@
     "vlak": 5541
    },
    "prvni": "2026-12-11",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -108807,7 +108801,7 @@
     "vlak": 5573
    },
    "prvni": "2026-12-11",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -108944,7 +108938,7 @@
     "vlak": 3594
    },
    "prvni": "2026-12-11",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -109013,7 +109007,7 @@
     "vlak": 1689
    },
    "prvni": "2026-12-11",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -109083,7 +109077,7 @@
     "vlak": 5541
    },
    "prvni": "2026-12-11",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -109149,7 +109143,7 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-12-11",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -109217,7 +109211,7 @@
    },
    "prvni": "2026-12-11",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -109394,7 +109388,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-12-11",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -109440,7 +109434,7 @@
    "sklep": null,
    "poi": {},
    "prvni": "2026-12-11",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -109495,7 +109489,7 @@
     "vlak": 1689
    },
    "prvni": "2026-12-11",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -109577,7 +109571,7 @@
     "vlak": 699
    },
    "prvni": "2026-12-12",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -109641,8 +109635,8 @@
    "sklep": true,
    "poi": {},
    "prvni": "2026-12-12",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -109696,7 +109690,7 @@
     "vlak": 4351
    },
    "prvni": "2026-12-14",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -109766,7 +109760,7 @@
     "vlak": 796
    },
    "prvni": "2026-12-14",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -109834,7 +109828,7 @@
     "vlak": 3788
    },
    "prvni": "2026-12-14",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -109906,7 +109900,7 @@
     "vlak": 2689
    },
    "prvni": "2026-12-14",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -109981,7 +109975,7 @@
    },
    "prvni": "2026-12-14",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -110052,8 +110046,8 @@
     "vlak": 2689
    },
    "prvni": "2026-12-14",
-   "posledni": "2026-12-14",
-   "aktivni": false,
+   "posledni": "2026-12-17",
+   "aktivni": true,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -110125,7 +110119,7 @@
     "vlak": 4351
    },
    "prvni": "2026-12-14",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -110262,7 +110256,7 @@
     "vlak": 5577
    },
    "prvni": "2026-12-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -110340,7 +110334,7 @@
     "vlak": 2954
    },
    "prvni": "2026-12-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -110407,7 +110401,7 @@
     "vlak": 2954
    },
    "prvni": "2026-12-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -110481,7 +110475,7 @@
    },
    "prvni": "2026-12-16",
    "posledni": "2026-12-16",
-   "aktivni": true,
+   "aktivni": false,
    "_detail": true,
    "_dv": 2,
    "historie": [
@@ -110561,7 +110555,7 @@
     "vlak": 1068
    },
    "prvni": "2026-12-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -110632,7 +110626,7 @@
     "vlak": 2749
    },
    "prvni": "2026-12-16",
-   "posledni": "2026-12-16",
+   "posledni": "2026-12-17",
    "aktivni": true,
    "_detail": true,
    "_dv": 2,
@@ -110658,29 +110652,310 @@
    },
    "poi_odhad": true,
    "dum": "sr-2975899724"
+  },
+  "sr-4094316620": {
+   "id": "sr-4094316620",
+   "zdroj": "Sreality",
+   "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/omice/4094316620",
+   "nazev": "Prodej rodinného domu 119 m², pozemek 195 m²",
+   "cena": 7490000,
+   "obec": "Omice",
+   "adresa": "Omice",
+   "lat": 49.1699328793564,
+   "lon": 16.4517306073199,
+   "presnost": "obec",
+   "pokoje": 3,
+   "dispozice": "3+1",
+   "uzitna": 119,
+   "pozemek": 195,
+   "typ": "patrový",
+   "poloha": "řadový",
+   "stavba": "cihla",
+   "stav": "velmi dobrý",
+   "penb": "G",
+   "rk": "Martin Kabrna",
+   "popis": "Hledáte rodinný dům v klidné lokalitě, obklopené přírodou, a přitom s Brnem na dosah? V Omicích nabízíme k prodeji rodinný dům o dispozici 3+1 s menším dvorem, prostorným sklepním zázemím a půdou, která nabízí zajímavý potenciál pro rozšíření obytné části domu. Dům prošel částečnou rekonstrukcí,…",
+   "fotky": [
+    "https://d18-a.sdn.cz/d_18/c_img_qI_C/kOeH76ZzJoCNDb2DrKIpkWFG/b22a.jpeg",
+    "https://d18-a.sdn.cz/d_18/c_img_qI_C/kOeH76ZzJoDzGg2GVsIpkWFj/466d.jpeg",
+    "https://d18-a.sdn.cz/d_18/c_img_qI_C/nOyKxaW35pHThPGSTIpkWGE/5659.jpeg"
+   ],
+   "vlastnosti": [
+    "sklep",
+    "klidná lokalita"
+   ],
+   "voda": "",
+   "kanalizace": "veřejná kanalizace",
+   "garaz": null,
+   "sklep": true,
+   "poi": {
+    "skolka": 186,
+    "skola": 2858,
+    "obchod": 50,
+    "lekar": 3924,
+    "bus": 22,
+    "vlak": 1068
+   },
+   "prvni": "2026-12-17",
+   "posledni": "2026-12-17",
+   "aktivni": true,
+   "_detail": true,
+   "_dv": 2,
+   "historie": [
+    {
+     "d": "2026-12-17",
+     "cena": 7490000
+    }
+   ],
+   "priroda": {
+    "les_m": 121,
+    "les_1km": 53,
+    "les_2km": 77,
+    "vyska": 388,
+    "prevyseni": 172,
+    "clenitost": 43
+   },
+   "_geo": "49.1699,16.4517",
+   "vzdusne": {
+    "rosice": 4.8,
+    "strelice": 4.0,
+    "padochov": 8.4
+   },
+   "dum": "sr-3423825996"
+  },
+  "sr-1653231692": {
+   "id": "sr-1653231692",
+   "zdroj": "Sreality",
+   "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/rosice/1653231692",
+   "nazev": "Prodej rodinného domu 159 m², pozemek 384 m²",
+   "cena": 12900000,
+   "obec": "Rosice",
+   "adresa": "1. května, Rosice",
+   "lat": 49.1796810300987,
+   "lon": 16.3891235356666,
+   "presnost": "ulice",
+   "pokoje": 4,
+   "dispozice": "4+kk",
+   "uzitna": 159,
+   "pozemek": 384,
+   "typ": "patrový",
+   "poloha": "řadový",
+   "stavba": "cihla",
+   "stav": "velmi dobrý",
+   "penb": "G",
+   "rk": "Eliška Kovalčíková",
+   "popis": "Hledáte příjemné rodinné bydlení, které nabízí dostatek prostoru a soukromí? Pak by vás mohl zaujmout tento rodinný dům o dispozici 4+KK s garáží, nacházející se v Rosicích. Srdcem celého domu je přízemí, kterému dominuje prostorná kuchyně propojená s jídelnou a obývacím pokojem. Tento otevřený…",
+   "fotky": [
+    "https://d18-a.sdn.cz/d_18/c_img_qI_C/oO2AMzH38tBgAQpINSIqE7vr/6a3e.jpeg",
+    "https://d18-a.sdn.cz/d_18/c_img_qI_C/oO2AMzH38tBvY1DIC1IqE7wL/bf8e.jpeg",
+    "https://d18-a.sdn.cz/d_18/c_img_qI_C/kOeH76ZzJoCei4fIqzIqE7wk/7244.jpeg"
+   ],
+   "vlastnosti": [
+    "garáž",
+    "sklep"
+   ],
+   "voda": "",
+   "kanalizace": "",
+   "garaz": true,
+   "sklep": true,
+   "poi": {
+    "skolka": 381,
+    "skola": 127,
+    "obchod": 222,
+    "lekar": 114,
+    "bus": 399,
+    "vlak": 433
+   },
+   "prvni": "2026-12-17",
+   "posledni": "2026-12-17",
+   "aktivni": true,
+   "_detail": true,
+   "_dv": 2,
+   "historie": [
+    {
+     "d": "2026-12-17",
+     "cena": 12900000
+    }
+   ],
+   "priroda": {
+    "les_m": 259,
+    "les_1km": 37,
+    "les_2km": 29,
+    "vyska": 305,
+    "prevyseni": 130,
+    "clenitost": 29
+   },
+   "_geo": "49.1797,16.3891",
+   "vzdusne": {
+    "rosice": 0.3,
+    "strelice": 8.6,
+    "padochov": 5.7
+   },
+   "dum": "sr-1653231692"
+  },
+  "sr-908742732": {
+   "id": "sr-908742732",
+   "zdroj": "Sreality",
+   "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/brno/908742732",
+   "nazev": "Prodej rodinného domu 148 m², pozemek 151 m²",
+   "cena": 12900000,
+   "obec": "Brno",
+   "adresa": "Kovařovicova, Žabovřesky",
+   "lat": 49.2133159,
+   "lon": 16.5727099,
+   "presnost": "adresa",
+   "pokoje": 3,
+   "dispozice": "5+kk",
+   "uzitna": 148,
+   "pozemek": 151,
+   "typ": "patrový",
+   "poloha": "řadový",
+   "stavba": "cihla",
+   "stav": "před rekonstrukcí",
+   "penb": "G",
+   "rk": "Ing. Petr Klimeš",
+   "popis": "Ve výhradním zastoupení majitele Vám nabízíme ke koupi rodinný dům na ulici Kovařovicova, v jedné z nejvyhledávanějších lokalit Brna – městské části Žabovřesky. Jedná se o cihlový řadový dům o dispozici 3+1 s půdními prostory, které přímo vybízejí k vybudování dalšího obytného podlaží. Nemovitost…",
+   "fotky": [
+    "https://d18-a.sdn.cz/d_18/c_img_qI_C/oO2AMzH38tkxj3GrfIpiOFT/8c80.jpeg",
+    "https://d18-a.sdn.cz/d_18/c_img_qI_C/oO2AMzH38tkxj3GrbIpiOF5/bf0c.jpeg",
+    "https://d18-a.sdn.cz/d_18/c_img_qI_C/kOeH76ZzJoDzGg2GSVIpiOGW/c1b9.jpeg"
+   ],
+   "vlastnosti": [
+    "sklep",
+    "k rekonstrukci"
+   ],
+   "voda": "",
+   "kanalizace": "veřejná kanalizace",
+   "garaz": null,
+   "sklep": true,
+   "poi": {
+    "skolka": 305,
+    "skola": 478,
+    "obchod": 403,
+    "lekar": 288,
+    "bus": 360,
+    "vlak": 2749
+   },
+   "prvni": "2026-12-17",
+   "posledni": "2026-12-17",
+   "aktivni": true,
+   "_detail": true,
+   "_dv": 2,
+   "historie": [
+    {
+     "d": "2026-12-17",
+     "cena": 12900000
+    }
+   ],
+   "priroda": {
+    "les_m": 519,
+    "les_1km": 42,
+    "les_2km": 46,
+    "vyska": 213,
+    "prevyseni": 137,
+    "clenitost": 33
+   },
+   "_geo": "49.2133,16.5727",
+   "vzdusne": {
+    "rosice": 13.9,
+    "strelice": 8.6,
+    "padochov": 18.4
+   },
+   "dum": "sr-2975899724"
+  },
+  "id-6b238439992326429a097ac5": {
+   "id": "id-6b238439992326429a097ac5",
+   "zdroj": "iDNES Reality",
+   "url": "https://reality.idnes.cz/detail/prodej/dum/rosice-1-kvetna/6b238439992326429a097ac5/",
+   "nazev": "Prodej domu 159 m² s pozemkem 384 m²",
+   "cena": 12900000,
+   "obec": "Rosice",
+   "adresa": "1. května, Rosice",
+   "lat": 49.1797217243,
+   "lon": 16.3888026527,
+   "presnost": "adresa",
+   "pokoje": 4,
+   "dispozice": "4+kk",
+   "uzitna": 159,
+   "pozemek": 384,
+   "typ": "",
+   "poloha": "řadový",
+   "stavba": "cihla",
+   "stav": "",
+   "penb": "G",
+   "rk": "Allrisk reality & finance, a.s.",
+   "popis": "PRODEJ RODINNÉHO DOMU S GARÁŽÍ V ROSICÍCH Hledáte příjemné rodinné bydlení, které nabízí dostatek prostoru a soukromí? Pak by vás mohl zaujmout tento rodinný dům o dispozici 4+KK s garáží, nacházející se v Rosicích. Srdcem celého domu je přízemí, kterému dominuje prostorná kuchyně propojená s…",
+   "fotky": [
+    "https://sta-reality2.1gr.cz/sta/compile/thumbs/d/0/9/83e10df77fca99b0c220f8c1c4a50.webp",
+    "https://sta-reality2.1gr.cz/sta/compile/thumbs/5/6/2/eaaaaf7929502ed92e8439c886dcb.jpg",
+    "https://sta-reality2.1gr.cz/sta/compile/thumbs/3/5/2/0d32ccf76c5782c43507c90a67fdc.jpg"
+   ],
+   "vlastnosti": [
+    "garáž",
+    "sklep"
+   ],
+   "voda": "",
+   "kanalizace": "",
+   "garaz": true,
+   "sklep": true,
+   "poi": {
+    "skolka": 381,
+    "skola": 127,
+    "obchod": 222,
+    "lekar": 114,
+    "bus": 399,
+    "vlak": 433
+   },
+   "prvni": "2026-12-17",
+   "posledni": "2026-12-17",
+   "aktivni": true,
+   "_detail": true,
+   "_dv": 2,
+   "historie": [
+    {
+     "d": "2026-12-17",
+     "cena": 12900000
+    }
+   ],
+   "priroda": {
+    "les_m": 259,
+    "les_1km": 37,
+    "les_2km": 29,
+    "vyska": 305,
+    "prevyseni": 130,
+    "clenitost": 29
+   },
+   "_geo": "49.1797,16.3888",
+   "vzdusne": {
+    "rosice": 0.3,
+    "strelice": 8.6,
+    "padochov": 5.6
+   },
+   "poi_odhad": true,
+   "dum": "sr-1653231692"
   }
  },
  "zdroje": {
   "Sreality": {
    "ok": true,
-   "pocet": 409,
-   "cas": "2026-12-16T15:28:48+00:00"
+   "pocet": 413,
+   "cas": "2026-12-17T11:03:31+00:00"
   },
   "iDNES Reality": {
    "ok": true,
-   "pocet": 400,
-   "cas": "2026-12-16T15:29:18+00:00"
+   "pocet": 404,
+   "cas": "2026-12-17T11:04:05+00:00"
   },
   "Bezrealitky": {
    "ok": true,
    "pocet": 6,
-   "cas": "2026-12-16T15:29:33+00:00"
+   "cas": "2026-12-17T11:04:20+00:00"
   },
   "Reas": {
    "ok": true,
    "pocet": 54,
-   "cas": "2026-12-16T15:29:47+00:00"
+   "cas": "2026-12-17T11:04:33+00:00"
   }
  },
- "aktualizovano": "2026-12-16T15:29:47+00:00"
+ "aktualizovano": "2026-12-17T11:04:33+00:00"
 }
